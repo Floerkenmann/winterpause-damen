@@ -195,7 +195,7 @@ footer{color:var(--soft);font-size:14px;padding-block:24px}
 <h3 id="ntitle"></h3>
 <div class="meta" id="nmeta"></div>
 <ol id="nsteps"></ol>
-<div class="row2"><button class="btn main" id="ndone">Erledigt</button><a class="btn sub" href="#uebungen">Übungen ansehen</a></div>
+<div class="row2"><button class="btn main" id="ndone">Erledigt</button><a class="btn sub" id="nex" href="#uebungen">Übungen ansehen</a></div>
 </div>
 <div>
 <div class="card">
@@ -408,8 +408,8 @@ $("progt").textContent=`${n} von ${all} Einheiten erledigt · diese Woche ${wn} 
 chal();
 $("share").href="https://wa.me/?text="+encodeURIComponent(`${WK[cur].n} Winterpause: ${wn} von ${P.w[cur].length} Einheiten erledigt.`);
 const nx=next();
-if(!nx){$("nlab").textContent="Alles erledigt";$("ntitle").textContent="Stark. Bis Samstag, 09.01.";$("nmeta").textContent="";$("nsteps").innerHTML="";$("ndone").hidden=true;return}
-const x=S[P.w[nx[0]][nx[1]]];$("ndone").hidden=false;$("ndone").dataset.k=id(nx[0],nx[1]);
+if(!nx){$("nlab").textContent="Alles erledigt";$("ntitle").textContent="Stark. Bis Samstag, 09.01.";$("nmeta").textContent="";$("nsteps").innerHTML="";$("ndone").hidden=true;$("nex").hidden=true;return}
+const xk=P.w[nx[0]][nx[1]],x=S[xk];$("ndone").hidden=false;$("nex").hidden=!(xk==="A"||xk==="A+");$("ndone").dataset.k=id(nx[0],nx[1]);
 $("nlab").textContent=nx[0]===cur?"Als Nächstes":"Noch offen aus "+WK[nx[0]].n;
 $("ntitle").textContent=x.n;$("nmeta").textContent=x.t+" · "+WK[nx[0]].n;
 $("nsteps").innerHTML=x.s.map(l=>`<li>${l}</li>`).join("")+(x.v?`<li style="list-style:none;margin-left:-22px">${vl(x.v)}</li>`:"");
