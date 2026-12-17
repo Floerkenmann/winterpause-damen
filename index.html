@@ -213,7 +213,7 @@ footer{color:var(--soft);font-size:14px;padding-block:24px}
 <section class="sec" style="padding-top:0"><div class="wrap">
 <div class="card chal" id="challenge">
 <h2>Team-Challenge</h2>
-<p>Die Challenge schafft, wer bis Freitag 08.01. mindestens 5 Einheiten erledigt. Das gilt für alle drei Pläne.</p>
+<p>Die Challenge schafft, wer bis Freitag 08.01. mindestens 6 Einheiten erledigt. Das gilt für alle drei Pläne.</p>
 <p>Ab 8 Spielerinnen zahle ich für jede 2 € in die Mannschaftskasse. Schaffen es alle 14, lege ich 2 € drauf und es werden 30 €. Unter 8 Spielerinnen gibt es nichts.</p>
 <div class="lad" aria-label="Staffel der Team-Challenge">
 <div class="no"><b>0 €</b>unter 8</div>
@@ -223,7 +223,7 @@ footer{color:var(--soft);font-size:14px;padding-block:24px}
 <div class="top"><b>30 €</b>alle 14</div>
 </div>
 <div class="me" id="me">
-<div><div class="big" id="chn">0<span> von 5 Einheiten</span></div><div class="bar"><div id="chb"></div></div><p class="meta" id="cht" style="margin:0"></p></div>
+<div><div class="big" id="chn">0<span> von 6 Einheiten</span></div><div class="bar"><div id="chb"></div></div><p class="meta" id="cht" style="margin:0"></p></div>
 <div><label class="f" for="nm">Dein Vorname für die Meldung</label><input class="t" id="nm" autocomplete="given-name" placeholder="Vorname"><a class="btn main" id="chs" href="#" target="_blank" rel="noopener" style="margin-top:10px;width:100%" hidden>Geschafft! In der Teamgruppe melden</a></div>
 </div>
 </div>
@@ -385,11 +385,11 @@ for(let k=0;k<cur;k++)for(let j=0;j<P.w[k].length;j++)if(!st.c[id(k,j)])return[k
 return null;
 }
 function chal(){
-let n=0;W[p].w.forEach((s,k)=>s.forEach((x,j)=>{if(st.c[id(k,j)])n++}));const ok=n>=5;
-$("chn").firstChild.textContent=n;$("chn").lastChild.textContent=ok?" Einheiten erledigt":" von 5 Einheiten";
-$("chb").style.width=Math.min(100,100*n/5)+"%";
+let n=0;W[p].w.forEach((s,k)=>s.forEach((x,j)=>{if(st.c[id(k,j)])n++}));const ok=n>=6;
+$("chn").firstChild.textContent=n;$("chn").lastChild.textContent=ok?" Einheiten erledigt":" von 6 Einheiten";
+$("chb").style.width=Math.min(100,100*n/6)+"%";
 $("me").classList.toggle("ok",ok);
-$("cht").textContent=ok?"Du hast die Challenge geschafft. Melde dich in der Teamgruppe.":`Noch ${5-n} ${5-n===1?"Einheit":"Einheiten"} bis zur Challenge.`;
+$("cht").textContent=ok?"Du hast die Challenge geschafft. Melde dich in der Teamgruppe.":`Noch ${6-n} ${6-n===1?"Einheit":"Einheiten"} bis zur Challenge.`;
 const nm=($("nm").value||"").trim();
 $("chs").hidden=!ok;
 $("chs").href="https://wa.me/?text="+encodeURIComponent(`Winterpause-Challenge geschafft: ${n} Einheiten erledigt.${nm?" "+nm:""}`);
