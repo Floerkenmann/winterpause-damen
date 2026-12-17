@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winterpause Trainingsplan</title>
+<meta name="description" content="Mindestens zwei kurze Einheiten pro Woche bis zum 09.01. Drei Pläne, gezeichnete Übungen, Videos und Quellen.">
+<meta property="og:title" content="1. Damen HSG Hannover West · Winterpause 17.12. bis 09.01.">
+<meta property="og:description" content="Zweimal 20 Minuten pro Woche, damit im Januar keine Zerrung kommt. Wähle Basis, Plus oder Wiedereinstieg.">
+<meta name="theme-color" content="#0f2a5c">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Winterpause">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:light-dark(#f7f8fb,#081024);--paper:light-dark(#ffffff,#0f1a36);--ink:light-dark(#0b1833,#edf1fa);--soft:light-dark(#53607c,#a4b1cf);--line:light-dark(#dde3ee,#22325a);--blue:#0f2a5c;--blue2:#1a3f88;--court:#2d5bb8;--or:#ff6a1a;--or-ink:light-dark(#c2410c,#ff8b4a);--fig:light-dark(#0b1833,#e6ecf8);--prop:light-dark(#d6dcea,#2a3b66)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .35em}
+h1{font-size:clamp(40px,8vw,64px);font-weight:800}
+h2{font-size:clamp(30px,5vw,42px);font-weight:800}
+h3{font-size:23px;font-weight:700}
+p{margin:0 0 .75em;max-width:66ch}
+a{color:var(--or-ink)}
+button,.btn{font:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(4vw,16px)}
+.sec{padding-block:clamp(28px,5vw,56px)}
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero svg.court{position:absolute;right:-60px;bottom:-40px;width:min(620px,95vw);pointer-events:none}
+.hero .wrap{position:relative;padding-block:clamp(26px,5vw,52px)}
+.hero p{color:#d3def5}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.count{text-align:right}
+.count b{display:block;font:800 clamp(64px,13vw,120px)/.85 "Barlow Condensed",sans-serif;color:var(--or)}
+.count span{font-size:15px;color:#d3def5}
+.lead{font-size:19px;max-width:40ch}
+.team{font:700 17px/1.2 "Barlow Condensed",Barlow,sans-serif;color:var(--or)!important;margin:0 0 6px;letter-spacing:.01em}
+.q{font-weight:600;margin:22px 0 8px;color:#fff}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pick button{all:unset;box-sizing:border-box;cursor:pointer;background:#ffffff14;border:2px solid #ffffff30;border-radius:12px;padding:12px 14px;color:#fff;min-height:44px;transition:transform .15s,background .15s}
+.pick button:hover{transform:translateY(-2px);background:#ffffff22}
+.pick button:active{transform:translateY(0)}
+.pick button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.pick button[aria-pressed=true]{background:#fff;color:var(--blue);border-color:var(--or)}
+.pick strong{display:block;font:800 25px/1.05 "Barlow Condensed",sans-serif}
+.pick small{display:block;font-size:14px;line-height:1.35;margin-top:3px;opacity:.85}
+.tl{display:flex;gap:3px;margin-top:22px;font-size:13px}
+.tl div{background:#ffffff1c;border-radius:5px;padding:6px 8px;color:#d3def5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl div.now{background:#fff;color:var(--blue);font-weight:700}
+.tl div.go{background:var(--or);color:#160a04;font-weight:700;flex:0 0 auto}
+.tabs{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:4px}
+.tabs a{flex:1;text-align:center;padding:13px 6px;text-decoration:none;color:var(--soft);font-weight:700;border-bottom:3px solid transparent;min-height:44px}
+.tabs a[aria-current=page]{color:var(--ink);border-color:var(--or)}
+.tabs a:focus-visible{outline:3px solid var(--or);outline-offset:-3px}
+.view[hidden],section[hidden]{display:none}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,24px)}
+.next{border:2px solid var(--or)}
+.next .lab{font-weight:700;color:var(--or-ink);font-size:15px;margin-bottom:4px}
+.next h3{font-size:32px}
+.meta{color:var(--soft);font-size:15px}
+.next ol,.sess ol{margin:8px 0 14px;padding-left:22px}
+.next li,.sess li{margin-bottom:5px}
+.row2{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:10px;border:0;cursor:pointer;font-weight:700;text-decoration:none;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
+.btn:active{transform:translateY(0)}
+.btn:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.btn.main{background:var(--or);color:#160a04}
+.btn.sub{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.five{margin-top:14px;background:var(--blue2);color:#fff;border:0}
+.five p{color:#d8e2f7;margin:0}
+.five b{color:#fff}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.wk{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.wk:first-of-type{border-top:0}
+.wk h3{margin:0;font-size:21px}
+.wk .d{font-size:14px;color:var(--soft)}
+.wk.cur h3::after{content:" · jetzt";color:var(--or-ink);font-size:16px}
+.chk{display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:flex;align-items:center;gap:9px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;min-height:46px;cursor:pointer;font-size:15px;background:var(--paper);transition:transform .15s}
+.chk label:hover{transform:translateY(-2px)}
+.chk input{width:20px;height:20px;accent-color:var(--or);flex:none}
+.chk label:has(input:checked){border-color:var(--or);color:var(--soft)}
+.chk label:has(input:checked) span{text-decoration:line-through}
+.chk small{color:var(--soft);display:block;font-size:13px}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0}
+.bar div{height:100%;background:var(--or);width:0;transition:width .3s}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:14px 0;font:700 21px/1.2 "Barlow Condensed",sans-serif;list-style:none;display:flex;justify-content:space-between;gap:10px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--or-ink);font-size:26px;line-height:.8}
+details[open] summary::after{content:"–"}
+summary span{font:500 15px Barlow,sans-serif;color:var(--soft);margin-left:auto}
+details .in{padding-bottom:14px}
+.stage{border-top:5px solid var(--court);padding-top:12px}
+.stage:nth-child(3){border-color:var(--or)}
+.test{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px;margin-top:10px}
+.start{background:var(--blue);color:#fff}
+.start p,.start li{color:#d3def5}
+.start ul{padding-left:20px;margin:0;max-width:66ch}
+.start li{margin-bottom:6px}
+label.f{display:block;font-weight:600;margin:10px 0 4px;font-size:15px}
+input.t{width:100%;font:inherit;font-size:16px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink)}
+input.t:focus-visible{outline:3px solid var(--or);border-color:transparent}
+.sug{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.sug button{font:inherit;font-size:14px;padding:6px 12px;min-height:44px;border-radius:22px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px}
+.ex .card{display:flex;flex-direction:column;gap:8px}
+.ex svg{width:100%;height:auto;background:var(--bg);border-radius:10px}
+.ex ol{margin:0;padding-left:20px;font-size:15.5px}
+.ex li{margin-bottom:4px}
+.dose{font-weight:700;color:var(--or-ink)}
+.cue{font-size:15px;color:var(--soft);margin:0}
+.ex .row2{margin-top:auto}
+.btn.sub{font-size:15px;min-height:44px;padding:8px 14px}
+.fl{stroke:var(--fig);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.hl{stroke:var(--or)}
+.hd{fill:var(--fig)}
+.pr{fill:var(--prop)}
+.gr{stroke:var(--line);stroke-width:2}
+.ar{fill:var(--or)}
+.bd{stroke:var(--or);stroke-width:2;stroke-dasharray:4 4;fill:none}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-bottom:26px}
+.nums b{display:block;font:800 44px/1 "Barlow Condensed",sans-serif;color:var(--or-ink)}
+.nums p{font-size:15px;margin:6px 0 0}
+.src{list-style:none;padding:0;margin:0}
+.src li{padding:12px 0;border-top:1px solid var(--line);font-size:15.5px}
+.src .w{color:var(--soft);font-size:14px;display:block;margin-top:2px}
+footer{color:var(--soft);font-size:14px;padding-block:24px}
+@media(max-width:600px){.pick{grid-template-columns:1fr}.pick small{display:inline;margin-left:6px}.pick strong{display:inline;font-size:22px}.wk{grid-template-columns:1fr;gap:8px}.count{text-align:left}.tl{font-size:12px}.tl div{padding:5px 6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.inst{margin-bottom:14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.inst img{width:52px;height:52px;border-radius:12px;flex:none}
+.inst div{flex:1 1 220px}
+.inst p{margin:0;font-size:15px}
+.inst h3{margin-bottom:2px;font-size:21px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<svg class="court" viewBox="0 0 600 400" aria-hidden="true"><g fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="5"><rect x="40" y="20" width="700" height="360"/><path d="M40 80 A 150 150 0 0 1 190 200 A 150 150 0 0 1 40 320"/><path d="M40 30 A 210 210 0 0 1 250 200 A 210 210 0 0 1 40 370" stroke-dasharray="18 14"/><line x1="26" y1="170" x2="40" y2="170"/><line x1="26" y1="230" x2="40" y2="230"/></g><line x1="420" y1="20" x2="420" y2="380" stroke="#ff6a1a" stroke-opacity=".55" stroke-width="5"/></svg>
+<div class="wrap">
+<div class="top">
+<div><p class="team">1. Damen · HSG Hannover West</p><h1>Winterpause</h1><p class="lead">Zweimal 20 Minuten pro Woche, damit am 9. Januar beim ersten Sprint nichts reißt.</p></div>
+<div class="count"><b id="days">23</b><span id="dayst">Tage bis zum Wiedereinstieg</span></div>
+</div>
+<p class="q">Welcher Plan passt zu dir?</p>
+<div class="pick" role="group" aria-label="Plan wählen">
+<button id="p-basis" data-p="basis" aria-pressed="true"><strong>Basis</strong><small>Ich will fit bleiben. Für alle.</small></button>
+<button id="p-plus" data-p="plus" aria-pressed="false"><strong>Plus</strong><small>Ich will im Januar besser sein.</small></button>
+<button id="p-back" data-p="back" aria-pressed="false"><strong>Wiedereinstieg</strong><small>Ich war länger raus.</small></button>
+</div>
+<div class="tl" id="tl" aria-label="Wochen der Winterpause"></div>
+</div>
+</header>
+
+<nav class="tabs" aria-label="Bereiche"><div class="wrap"><a href="#plan" data-v="plan">Mein Plan</a><a href="#uebungen" data-v="uebungen">Übungen</a><a href="#quellen" data-v="quellen">Quellen</a></div></nav>
+
+<main>
+<div class="view" id="v-plan">
+<section class="sec"><div class="wrap">
+<div class="card inst" id="inst" hidden>
+<img src="icons/icon-192.png" alt="">
+<div><h3>Optional: als App aufs Handy</h3><p id="insttxt">Der Plan läuft auch einfach so im Browser. Auf dem iPhone legst du ihn in Safari über Teilen und „Zum Home-Bildschirm“ ab. Nutze danach nur noch die App, weil die Häkchen getrennt gespeichert werden.</p></div>
+<button class="btn main" id="instbtn" hidden>Installieren</button>
+</div>
+<div class="grid2">
+<div class="card next" aria-live="polite">
+<div class="lab" id="nlab">Als Nächstes</div>
+<h3 id="ntitle"></h3>
+<div class="meta" id="nmeta"></div>
+<ol id="nsteps"></ol>
+<div class="row2"><button class="btn main" id="ndone">Erledigt</button><a class="btn sub" href="#uebungen">Übungen ansehen</a></div>
+</div>
+<div>
+<div class="card">
+<h3>Mein Stand</h3>
+<div class="bar"><div id="prog"></div></div>
+<p class="meta" id="progt"></p>
+<p>Schick deinen Stand am Sonntag in die Teamgruppe.</p>
+<a class="btn sub" id="share" href="#" target="_blank" rel="noopener">In die Teamgruppe teilen</a>
+</div>
+<div class="card five"><h3>Keine Zeit? 5 Minuten zählen.</h3><p>An den Feiertagen und an vollen Tagen reicht die Kurzversion. Mach <b>1 Satz Nordics</b>, <b>1 Satz Copenhagen</b> pro Seite und <b>1 Satz Wadenheben</b>. Das hält die Muskeln an die Belastung gewöhnt.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<h2 id="wtitle">Meine Wochen</h2>
+<p id="wintro"></p>
+<div id="weeks"></div>
+</div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<h2>Was in den Einheiten steckt</h2>
+<div id="sess"></div>
+</div></section>
+
+<section class="sec" id="stufen" style="padding-top:0" hidden><div class="wrap">
+<h2>Die drei Checks</h2>
+<p>Du gehst erst eine Stufe weiter, wenn der Check ohne Schmerzen klappt. Klappt er noch nicht, wiederholst du die Woche. Das ist normal. Bei einer Verletzung oder anhaltenden Schmerzen gilt dieser Plan nicht. Dann bitte zuerst zur Ärztin oder Physio.</p>
+<div class="grid2" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))">
+<div class="stage"><h3>Stufe 1 · Grundlage</h3><p>Lauf-Geh-Wechsel und Kraftzirkel in der kleinsten Dosis.</p><div class="test"><b>Check 1</b><br>20 Min am Stück locker laufen. 15 einbeinige Hüftbrücken pro Seite. 20 einbeinige Wadenheben pro Seite.</div></div>
+<div class="stage"><h3>Stufe 2 · Tempo</h3><p>Laufen mit Steigerungsläufen bis 70–80 %. Beidbeinige Landungen und leichtes Werfen gegen eine Wand.</p><div class="test"><b>Check 2</b><br>30 Min am Stück laufen. 5 einbeinige Hüpfer pro Bein stabil landen. Steigerungsläufe bis 80 % ohne Ziehen hinten im Oberschenkel.</div></div>
+<div class="stage"><h3>Stufe 3 · Handballnah</h3><p>Antritte bis 90 %, einbeinige Sprünge und Richtungswechsel.</p><div class="test"><b>Check 3</b><br>6 Nordics langsam und kontrolliert. Antritte über 20 m ohne Schmerz.</div></div>
+</div>
+</div></section>
+
+<section class="sec start"><div class="wrap">
+<h2>Ab Samstag, 09.01.</h2>
+<p>Dann trainieren wir wieder zusammen. Die ersten Wochen steigern wir schrittweise. Wer in der Pause drangeblieben ist, kommt dabei leichter mit.</p>
+<p>Fragen, Zweifel oder Schmerzen? Schreib mir direkt und nicht in die Gruppe.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<details>
+<summary>Optional: mein Wenn-dann-Plan <span>hilft gegen Aufschieben</span></summary>
+<div class="in">
+<p>Hänge die Einheit an etwas, das du sowieso machst. Tipp einen Vorschlag an oder schreib deinen eigenen.</p>
+<div class="grid2">
+<div><label class="f" for="w1">Wenn …</label><input class="t" id="w1" placeholder="ich montags nach Hause komme"><div class="sug" data-for="w1"><button type="button">ich nach dem Frühstück aufstehe</button><button type="button">ich von der Arbeit komme</button><button type="button">die Serie zu Ende ist</button></div></div>
+<div><label class="f" for="d1">dann mache ich …</label><input class="t" id="d1" placeholder="den Kraftzirkel im Wohnzimmer"><div class="sug" data-for="d1"><button type="button">den Kraftzirkel</button><button type="button">die 5-Minuten-Version</button><button type="button">die Laufrunde mit einer Mitspielerin</button></div></div>
+</div>
+</div>
+</details>
+</div></section>
+</div>
+
+<div class="view" id="v-uebungen" hidden>
+<section class="sec"><div class="wrap">
+<h2>Die Übungen</h2>
+<p>Die Dosierung passt zu deinem Plan <b id="expl">Basis</b>. Die Videos zeigen dieselbe Übung, manchmal in einer etwas anderen Variante. Langsam und sauber geht vor viel. Leichter Muskelkater ist am Anfang normal, stechender Schmerz nicht. Du brauchst keine Hanteln. Ein Sofa, eine Treppenstufe und ein Kissen reichen. Für die Schulter hilft ein Theraband.</p>
+<div class="ex" id="ex"></div>
+</div></section>
+</div>
+
+<div class="view" id="v-quellen" hidden>
+<section class="sec"><div class="wrap">
+<h2>Warum das wirkt</h2>
+<div class="nums" id="nums"></div>
+<h2 style="margin-top:12px">Alle Quellen</h2>
+<p>Alle Studien sind veröffentlicht und über den Link nachlesbar. Die Zahlen stammen aus Studien mit Frauen und Männern aus Handball, Fußball, Basketball und Volleyball. Die Dosierungen für zu Hause sind daraus abgeleitet und als Gesamtpaket nicht getestet.</p>
+<ul class="src" id="src"></ul>
+</div></section>
+</div>
+</main>
+
+<footer><div class="wrap">Deine Haken und Eingaben bleiben nur in diesem Browser auf deinem Gerät.</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const S={
+A:{n:"Kraftzirkel",t:"15–20 Min",s:["2 Min warm machen mit Hampelmann und Kniehebelauf am Platz.","Alle 8 Übungen aus dem Reiter Übungen nacheinander in deiner Dosierung.","Zwischen zwei Einheiten mit Nordics liegt mindestens ein Tag."]},
+B:{n:"Laufen mit Tempo",t:"25–30 Min",v:[["Video Steigerungsläufe auf Deutsch","https://www.youtube.com/watch?v=Qrq80TuNoB8"]],s:["8 Min locker einlaufen.","5 Min Bremsen und Landen. Lauf 4 × locker an und stopp in zwei Schritten tief ab. Danach 2 × 5 Sprünge aus dem Stand mit weicher Landung.","2 × 4 Min zügig. Du kannst nur noch kurze Sätze sprechen. Dazwischen 2 Min gehen.","Steigerungsläufe über 60 m. Langsam anlaufen, schneller werden und auslaufen. Das Zieltempo steigt jede Woche (W1 70 %, W2 80 %, W3 85 %, W4 90 %)."],x:"70 % fühlt sich flott und locker an. 90 % ist fast voll, aber noch kontrolliert. Lauf nur auf trockenem Boden. Bei Glätte gehen Treppe, Rad oder Crosstrainer mit 2 × 4 Min zügig."},
+"A+":{n:"Kraftzirkel Plus",t:"25–30 Min",v:[["Video bulgarische Kniebeuge","https://www.youtube.com/watch?v=tcEAeBjSkHI"]],s:["Kraftzirkel in der Plus-Dosierung.","Bulgarische Kniebeuge mit dem hinteren Fuß auf dem Sofa, 3 × 8 pro Bein. In 3 Sek langsam absenken.","Liegestütz 3 × 8–12."]},
+"B+":{n:"Intervalle",t:"30 Min",s:["10 Min einlaufen.","4 × 4 Min hart. Am Ende kannst du kaum noch sprechen. Dazwischen 3 Min locker traben.","Für Abwechslung gehen auch 2 Blöcke à 8 Min mit 15 Sek schnell und 15 Sek locker."]},
+"C+":{n:"Sprint und Sprung",t:"30 Min",v:[["Video 5-10-5","https://www.youtube.com/watch?v=z-wV9O8y-a0"],["Video Abstoppen FIFA 11+","https://www.youtube.com/watch?v=mFpOPRUohgA"]],s:["10 Min einlaufen und 4 Steigerungsläufe.","6 × 20 m Antritt. Zurück gehst du locker. Woche 1 bis 80 %, Woche 2 bis 90 %, danach bis 95 %.","4 × Richtungswechsel über 5-10-5 m, geplant und kontrolliert.","3 × 5 Strecksprünge und 3 × 6 Seitsprünge pro Seite. Jede Landung 2 Sek halten."]},
+D:{n:"Locker bewegen",t:"30–45 Min",s:["Ruhiger Dauerlauf, Rad oder Schwimmen. Unterhalten muss noch gehen."]},
+L:{n:"Lauf-Geh-Wechsel",t:"20–30 Min",s:["Start mit 8 × 2 Min locker laufen und 1 Min gehen.","Jedes Mal etwas länger laufen, bis 20–30 Min am Stück gehen.","Nicht schneller werden, nur länger."]},
+C1:{n:"Check 1",t:"10 Min",s:["Test aus Stufe 1 machen. Klappt er, startet Stufe 2."]},
+C2:{n:"Check 2",t:"10 Min",s:["Test aus Stufe 2 machen. Klappt er, startet Stufe 3."]}
+};
+const W={
+basis:{t:"Basis: zwei Einheiten pro Woche",i:"Das Minimum für alle. Die Tage wählst du selbst.",w:[["A","B"],["A","B"],["A","B"],["A","B"]]},
+plus:{t:"Plus: drei bis vier Einheiten pro Woche",i:"Für alle, die besser zurückkommen wollen. Tempo ist wichtiger als Dauer.",w:[["A+","B+","C+"],["A+","B+","C+"],["A+","B+","C+","D"],["A+","B+","C+"]]},
+back:{t:"Wiedereinstieg: Schritt für Schritt",i:"Du startest in Stufe 1. Die Checks entscheiden, wann es weitergeht, nicht der Kalender.",w:[["L","A","L"],["L","A","L","C1"],["B","A","L","A"],["B","A","C2","C+"]]}
+};
+const WK=[{n:"Woche 1",d:"Do 17.12. – So 20.12.",e:[2026,11,20]},{n:"Woche 2",d:"Mo 21.12. – So 27.12.",e:[2026,11,27],x:"Weihnachten: 5 Minuten zählen"},{n:"Woche 3",d:"Mo 28.12. – So 03.01.",e:[2027,0,3],x:"Silvester: 5 Minuten zählen"},{n:"Woche 4",d:"Mo 04.01. – Fr 08.01.",e:[2027,0,8],x:"Tempo hoch"}];
+
+const EX=[
+{n:"Nordic Hamstring",v:[["Video FIFA 11+ (Partner)", "https://www.youtube.com/watch?v=rfZ-i7erbaY"], ["Erklärvideo auf Deutsch", "https://www.youtube.com/watch?v=kzGXXxDK420"]],s:["Knie auf ein Kissen. Die Füße stecken unter dem Sofa oder eine Partnerin hält die Fersen.","Körper gerade von Knie bis Kopf. Langsam nach vorn sinken lassen und so lange wie möglich bremsen.","Mit den Händen abfangen und dich zurückdrücken."],c:"Die Hüfte bleibt gestreckt. Nicht im Hintern abknicken.",d:{basis:"W1 2×3 · W2 2×4 · ab W3 2×5",plus:"W1 2×4 · ab W2 2×6",back:"Stufe 1 2×3 · danach 2×5"},
+f:[{p:'<rect class="pr" x="8" y="66" width="44" height="26" rx="4"/><rect class="pr" x="62" y="88" width="20" height="5" rx="2"/>',l:[[44,88,72,88],[72,58,72,32],[72,34,81,44,74,51]],h:[[72,88,72,58]],c:[72,22]},
+{p:'<rect class="pr" x="8" y="66" width="44" height="26" rx="4"/><rect class="pr" x="62" y="88" width="20" height="5" rx="2"/>',l:[[44,88,72,88],[95,71,116,53],[116,55,124,68,132,84]],h:[[72,88,95,71]],c:[124,46]}]},
+{n:"Copenhagen Adduktion",v:[["Video Knie-Version", "https://www.youtube.com/watch?v=nhGK-DxiGBE"], ["Video Fuß-Version", "https://www.youtube.com/watch?v=aGuAemGeyvA"]],s:["Seitstütz auf dem Unterarm. Das obere Knie liegt auf der Sofakante.","Das untere Bein hängt frei unter dem Sofa.","Hüfte anheben, bis der Körper eine Linie ist. 2 Sek halten und langsam absenken."],c:"Nicht nach hinten kippen. In der Plus-Version liegt der Fuß statt des Knies auf dem Sofa.",d:{basis:"Knie auf dem Sofa 2×5 pro Seite",plus:"Fuß auf dem Sofa 3×6–8",back:"Knie auf dem Sofa 2×4 pro Seite"},
+f:[{p:'<rect class="pr" x="118" y="62" width="38" height="30" rx="4"/>',l:[[48,90,30,90,33,67],[33,67,80,86],[80,86,104,90,120,90],[128,62,150,62]],h:[[80,86,128,62]],c:[22,58]},
+{p:'<rect class="pr" x="118" y="62" width="38" height="30" rx="4"/>',l:[[48,90,30,90,33,65],[33,65,80,63],[80,63,103,74,116,80],[128,60,150,60]],h:[[80,63,128,60]],c:[22,56]}]},
+{n:"Einbeinige Landung",v:[["Video", "https://www.youtube.com/watch?v=2ZhEVJeiE50"], ["VBG-Heft S. 66 (PDF, 14 MB)", "https://cdn.vbg.de/media/386d7bf0ed92424cab04fe7c27afad8b/dld:attachment/Trainingsuebungen_fuer_ein_starkes_Handballteam.pdf#page=66"]],s:["Auf einem Bein stehen.","Kleiner Hüpfer nach vorn und auf demselben Bein landen.","2 Sek ganz ruhig halten. Dann zurück und wiederholen."],c:"Das Knie zeigt über die Fußspitze und kippt nicht nach innen. Leise landen.",d:{basis:"2×6 pro Bein",plus:"3×6 seitlich pro Bein",back:"ab Stufe 2, erst beidbeinig"},
+f:[{p:'',l:[[62,52,62,26],[62,52,72,66,60,76],[62,28,54,42,58,54],[62,28,72,40,78,50]],h:[[60,90,62,70,62,52]],c:[62,16]},
+{p:'<path class="bd" d="M20 60 Q 60 16 100 54"/>',l:[[104,62,114,36],[104,62,94,72,84,76],[114,38,124,46,136,46],[114,38,104,48,100,58]],h:[[110,90,118,74,104,62]],c:[118,27]}]},
+{n:"Balance auf einem Bein",v:[["Video FIFA 11+", "https://www.youtube.com/watch?v=oN15EId6A3U"], ["VBG-Heft S. 62 (PDF, 14 MB)", "https://cdn.vbg.de/media/386d7bf0ed92424cab04fe7c27afad8b/dld:attachment/Trainingsuebungen_fuer_ein_starkes_Handballteam.pdf#page=62"]],s:["Auf ein gefaltetes Handtuch oder Kissen stellen.","Auf einem Bein stehen und mit dem anderen Fuß langsam vor, zur Seite und nach hinten tippen.","Danach das Bein wechseln."],c:"Das trainiert die Sprunggelenke. Schwerer wird es mit geschlossenen Augen.",d:{basis:"2×30 Sek pro Bein",plus:"2×45 Sek mit Augen zu",back:"2×30 Sek pro Bein"},
+f:[{p:'<rect class="pr" x="48" y="86" width="30" height="6" rx="3"/>',l:[[62,50,62,24],[62,50,74,66,86,84],[62,26,50,34,38,40],[62,26,74,34,86,40]],h:[[62,86,62,68,62,50]],c:[62,14]},
+{p:'<rect class="pr" x="48" y="86" width="30" height="6" rx="3"/>',l:[[62,50,62,24],[62,50,54,68,40,82],[62,26,50,34,38,40],[62,26,74,34,86,40]],h:[[62,86,62,68,62,50]],c:[62,14]}]},
+{n:"Wadenheben einbeinig",v:[["Video an der Stufe", "https://www.youtube.com/watch?v=ZSa8XCt6VLQ"]],s:["Mit dem Fußballen auf eine Treppenstufe stellen. Eine Hand an der Wand.","In 3 Sek ganz tief sinken lassen.","In 1 Sek ganz hoch auf die Zehenspitzen."],c:"Nutze den ganzen Bewegungsweg. Das andere Bein hängt locker.",d:{basis:"2×12 pro Bein",plus:"3×15 pro Bein",back:"2×10 pro Bein"},
+f:[{p:'<rect class="pr" x="16" y="-8" width="7" height="100"/><rect class="pr" x="60" y="80" width="60" height="12"/>',l:[[66,80,54,84],[58,62,58,44],[58,44,58,20],[58,44,66,60,60,72],[58,22,40,28,24,30]],h:[[56,83,58,62]],c:[58,11]},
+{p:'<rect class="pr" x="16" y="-8" width="7" height="100"/><rect class="pr" x="60" y="80" width="60" height="12"/>',l:[[66,80,58,70],[60,52,60,34],[60,34,60,12],[60,34,68,50,62,62],[60,14,42,20,24,22]],h:[[58,70,60,52]],c:[60,3]}]},
+{n:"Hüftbrücke einbeinig",v:[["Video", "https://www.youtube.com/watch?v=AVAXhy6pl7o"], ["VBG-Heft S. 45 (PDF, 14 MB)", "https://cdn.vbg.de/media/386d7bf0ed92424cab04fe7c27afad8b/dld:attachment/Trainingsuebungen_fuer_ein_starkes_Handballteam.pdf#page=45"]],s:["Auf den Rücken legen. Ein Fuß steht auf, das andere Bein ist gestreckt.","Becken hochdrücken, bis Schulter, Hüfte und Knie eine Linie bilden.","Kurz halten und langsam ablegen."],c:"Das Becken bleibt waagerecht und kippt nicht zur Seite.",d:{basis:"2×10 pro Seite",plus:"3×12, Fuß auf dem Sofa",back:"2×10 pro Seite"},
+f:[{p:'',l:[[34,86,70,88],[92,68,104,90],[70,88,116,66],[34,86,52,90]],h:[[70,88,92,68]],c:[24,82]},
+{p:'',l:[[34,86,70,70],[96,64,104,90],[70,70,114,51],[34,86,52,90]],h:[[70,70,96,64]],c:[24,82]}]},
+{n:"Schulter-Außenrotation",v:[["Video mit Band auf Deutsch", "https://www.youtube.com/watch?v=VsMYiMXrWYM"], ["Video Y-T-W", "https://www.youtube.com/watch?v=Yv6sUKOwOY8"]],s:["Theraband an der Türklinke festmachen. Seitlich zur Tür stehen.","Den Ellbogen am Körper anlegen, 90 Grad gebeugt.","Den Unterarm langsam gegen den Zug nach außen drehen und zurück."],c:"Ohne Band legst du dich auf den Bauch und hebst die Arme als Y, T und W an.",d:{basis:"2×12 mit Band oder 2×8 Y-T-W",plus:"3×15 mit Band und 2×8 Y-T-W",back:"2×10, ab Stufe 2 dazu Würfe"},
+f:[{p:'<rect class="pr" x="8" y="-8" width="8" height="100"/><circle class="ar" cx="16" cy="46" r="3"/><line class="bd" x1="16" y1="46" x2="80" y2="46"/>',l:[[80,22,80,56],[68,24,92,24],[80,56,74,90],[80,56,86,90],[68,24,66,40,66,56],[92,24,95,44]],h:[[95,44,80,46]],c:[80,11]},
+{p:'<rect class="pr" x="8" y="-8" width="8" height="100"/><circle class="ar" cx="16" cy="46" r="3"/><line class="bd" x1="16" y1="46" x2="118" y2="46"/>',l:[[80,22,80,56],[68,24,92,24],[80,56,74,90],[80,56,86,90],[68,24,66,40,66,56],[92,24,95,44]],h:[[95,44,118,46]],c:[80,11]}]},
+{n:"Seitstütz",v:[["Video auf Deutsch", "https://www.youtube.com/watch?v=ZRYKTCGI7BY"], ["Video FIFA 11+", "https://www.youtube.com/watch?v=U4qn6CHzZ2Q"]],s:["Auf die Seite legen und auf den Unterarm stützen.","Hüfte anheben, bis Kopf, Hüfte und Füße eine Linie bilden.","Halten, dann die Seite wechseln."],c:"Nicht durchhängen. Schwerer wird es mit angehobenem oberem Bein.",d:{basis:"2×30 Sek pro Seite",plus:"2×45 Sek, oberes Bein hoch",back:"2×20 Sek pro Seite"},
+f:[{p:'',l:[[48,90,30,90,33,68],[80,86,140,90]],h:[[33,68,80,86]],c:[24,59]},
+{p:'',l:[[48,90,30,90,33,67],[84,77,140,88]],h:[[33,67,84,77]],c:[24,58]}]}
+];
+const vl=v=>v&&v.length?`<div class="row2">${v.map(x=>`<a class="btn sub" href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join("")}</div>`:"";
+const pl=a=>{let s="";for(let i=0;i<a.length;i+=2)s+=a[i]+","+a[i+1]+" ";return s};
+const frame=(f,x)=>`<g transform="translate(${x} 0)"><line class="gr" x1="0" y1="92" x2="160" y2="92"/>${f.p}${f.l.map(a=>`<polyline class="fl" points="${pl(a)}"/>`).join("")}${f.h.map(a=>`<polyline class="fl hl" points="${pl(a)}"/>`).join("")}<circle class="hd" cx="${f.c[0]}" cy="${f.c[1]}" r="7"/></g>`;
+const fig=e=>`<svg viewBox="0 -8 330 104" role="img" aria-label="${esc(e.n)}: Start und Endposition">${frame(e.f[0],0)}<path class="ar" d="M158 40 l10 6 l-10 6z"/>${frame(e.f[1],170)}</svg>`;
+
+const NUMS=[{"b": "−51 %", "t": "Oberschenkelzerrungen, wenn Teams Nordics ins Training einbauen.", "s": "van Dyk 2019"}, {"b": "1 Satz", "t": "Nordics brachten so viel Kraftzuwachs wie 4 Sätze. Auch bei Fußballerinnen wirkte die kleine Menge so gut wie die große.", "s": "Lacome 2020; Amundsen 2022"}, {"b": "−35 %", "t": "Kreuzbandverletzungen bei erwachsenen Sportlerinnen mit Sprung- und Stabilitätstraining. Über alle Altersgruppen sind es rund −50 %.", "s": "Petushek 2019; Gu 2025"}, {"b": "−41 %", "t": "Leistenprobleme bei Fußballern mit der Copenhagen-Übung.", "s": "Harøy 2019"}, {"b": "−7,6 %", "t": "Sprunghöhe bei Basketballerinnen nach 3 Wochen Weihnachtspause ohne Training. Der 20-m-Sprint war 2 % langsamer.", "s": "Flórez-Gil 2025"}, {"b": "3 Wochen", "t": "Pause reichten bei Handballerinnen, damit Sprungkraft und Bremskraft sanken. Die Maximalkraft blieb.", "s": "García-Sánchez 2025"}, {"b": "2 Wochen", "t": "ohne Nordics reichten, damit der Längenzuwachs der hinteren Oberschenkelmuskeln wieder weg war.", "s": "Presland 2018"}, {"b": "> 20 Min", "t": "pro Einheit und mindestens zweimal pro Woche schützte Frauen am stärksten. Weniger hilft auch, nur schwächer.", "s": "Sugimoto 2014"}];
+const SRC=[{"k": "van Dyk 2019", "f": "van Dyk N, Behan FP, Whiteley R. Including the Nordic hamstring exercise in injury prevention programmes halves the rate of hamstring injuries. Br J Sports Med 53:1362–1370.", "u": "https://doi.org/10.1136/bjsports-2018-100045", "w": "Metaanalyse mit 8459 Sportlerinnen und Sportlern. Grundlage für die Nordics."}, {"k": "Lacome 2020", "f": "Lacome M et al. Hamstring eccentric strengthening program: does training volume matter? Int J Sports Physiol Perform 15:81–90.", "u": "https://doi.org/10.1123/ijspp.2018-0947", "w": "1 Satz wirkt wie 4 Sätze. 19 männliche Nachwuchsfußballer."}, {"k": "Amundsen 2022", "f": "Amundsen R et al. Effects of high and low training volume with the Nordic hamstring exercise in female football players. Transl Sports Med 2022:7133928.", "u": "https://doi.org/10.1155/2022/7133928", "w": "Fußballerinnen. 144 Wiederholungen wirkten wie 538. Grund für die kleine Nordic-Dosis."}, {"k": "Presland 2018", "f": "Presland JD et al. The effect of Nordic hamstring exercise training volume on biceps femoris long head architectural adaptation. Scand J Med Sci Sports 28:1775–1783.", "u": "https://doi.org/10.1111/sms.13085", "w": "Nach 2 Wochen ohne Training ging der Längenzuwachs verloren, die Kraft hielt 4 Wochen. Männliche Freizeitsportler."}, {"k": "Petushek 2019", "f": "Petushek EJ et al. Evidence-based best-practice guidelines for preventing ACL injuries in young female athletes. Am J Sports Med 47:1744–1753.", "u": "https://doi.org/10.1177/0363546518782460", "w": "Metaanalyse zu Sportlerinnen. Insgesamt OR 0,51. Im College- und Profialter OR 0,65."}, {"k": "Gu 2025", "f": "Gu J et al. Neuromuscular training for preventing knee injuries in female team athletes: a meta-analysis. Ann Med 57:2581891.", "u": "https://doi.org/10.1080/07853890.2025.2581891", "w": "Teamsportlerinnen. Kreuzband RR 0,50. Regelmäßigkeit war der stärkste Faktor."}, {"k": "Sugimoto 2014", "f": "Sugimoto D et al. Dosage effects of neuromuscular training intervention to reduce ACL injuries in female athletes. Sports Med 44:551–562.", "u": "https://doi.org/10.1007/s40279-013-0135-9", "w": "Sportlerinnen. Grundlage für zwei Einheiten pro Woche."}, {"k": "Harøy 2019", "f": "Harøy J et al. The Adductor Strengthening Programme prevents groin problems among male football players. Br J Sports Med 53:150–157.", "u": "https://doi.org/10.1136/bjsports-2017-098937", "w": "Grundlage für die Copenhagen-Übung. Männer."}, {"k": "Andersson 2017", "f": "Andersson SH et al. Preventing overuse shoulder injuries among throwing athletes: a cluster-randomised controlled trial in 660 elite handball players. Br J Sports Med 51:1073–1080.", "u": "https://doi.org/10.1136/bjsports-2016-096226", "w": "22 Frauen- und 23 Männerteams. 28 % weniger Schulterprobleme. Grundlage für die Schulterübung."}, {"k": "Olsen 2005", "f": "Olsen OE et al. Exercises to prevent lower limb injuries in youth sports: cluster randomised controlled trial. BMJ 330:449.", "u": "https://doi.org/10.1136/bmj.38330.632801.8F", "w": "Jugendhandball, überwiegend Mädchen. Knie und Sprunggelenk RR 0,53."}, {"k": "Achenbach 2018", "f": "Achenbach L et al. Neuromuscular exercises prevent severe knee injury in adolescent team handball players. Knee Surg Sports Traumatol Arthrosc 26:1901–1908.", "u": "https://doi.org/10.1007/s00167-017-4758-5", "w": "Deutsche Studie im Jugendhandball. Basis des Präventions-ABC."}, {"k": "Hupperets 2009", "f": "Hupperets MD et al. Effect of unsupervised home based proprioceptive training on recurrences of ankle sprain. BMJ 339:b2684.", "u": "https://doi.org/10.1136/bmj.b2684", "w": "Training allein zu Hause wirkte. 35 % weniger erneutes Umknicken. Grundlage für die Balance-Übung."}, {"k": "Flórez-Gil 2025", "f": "Flórez-Gil E et al. Quantifying the effects of detraining on female basketball players using physical fitness assessment sensors. Sensors 25:1967.", "u": "https://doi.org/10.3390/s25071967", "w": "Basketballerinnen, 3 Wochen Weihnachtspause ohne Training."}, {"k": "García-Sánchez 2025", "f": "García-Sánchez C et al. Effects of a short-term detraining period on neuromuscular performance in female handball players. J Strength Cond Res 39:e469–e477.", "u": "https://doi.org/10.1519/JSC.0000000000005008", "w": "14 Handballerinnen, 3 Wochen Pause."}, {"k": "Joo 2018", "f": "Joo CH. The effects of short term detraining and retraining on physical fitness in elite soccer players. PLoS One 13:e0196212.", "u": "https://doi.org/10.1371/journal.pone.0196212", "w": "2 Wochen Pause, danach 3 Wochen bis zur alten Sprintausdauer. Grund für den langsamen Start im Januar. Männer."}, {"k": "Spiering 2021", "f": "Spiering BA et al. Maintaining physical performance: the minimal dose of exercise needed to preserve endurance and strength over time. J Strength Cond Res 35:1449–1458.", "u": "https://doi.org/10.1519/JSC.0000000000003964", "w": "Übersicht. Fitness hält mit weniger Umfang, solange das Tempo hoch bleibt."}, {"k": "Mouton 2022", "f": "Mouton C et al. High incidence of ACL injuries within the first 2 months of the season in amateur team ball sports. Sports Health 14:183–187.", "u": "https://doi.org/10.1177/19417381211014140", "w": "Amateursport inklusive Frauenhandball. 30 % der Kreuzbandrisse der Frauen in den ersten 2 Monaten."}, {"k": "BHV Präventions-ABC", "f": "Achenbach L, Bayerischer Handball-Verband. Präventions-ABC. Übungen für das Handballspiel und -training. Version 1.0, 2020.", "u": "https://www.hs.mh.tum.de/fileadmin/w00bbr/sportdidaktik/Dateien/Praeventions_ABC_BHV.pdf", "w": "Deutsches Heimprogramm mit Dosierungen. PDF, 3,9 MB."}, {"k": "VBG 4x4 des Handballs", "f": "VBG. Trainingsübungen für ein starkes Handballteam.", "u": "https://cdn.vbg.de/media/386d7bf0ed92424cab04fe7c27afad8b/dld:attachment/Trainingsuebungen_fuer_ein_starkes_Handballteam.pdf", "w": "Bebilderte Übungen auf Deutsch. PDF, 14 MB."}, {"k": "IOC Get Set", "f": "App Get Set – Train Smarter. Internationales Olympisches Komitee mit OSTRC. Kostenlos für iOS und Android.", "u": "https://apps.apple.com/us/app/-/id894609112", "w": "Übungsvideos zum Offline-Speichern. Deutsch laut Beschreibung verfügbar."}];
+
+const st=(()=>{try{return JSON.parse(localStorage.getItem("wp-state")||"{}")}catch(e){return{}}})();
+let p=st.p||"basis";st.c=st.c||{};
+const save=()=>{try{localStorage.setItem("wp-state",JSON.stringify(st))}catch(e){}};
+const today=new Date();today.setHours(0,0,0,0);
+const D=a=>new Date(a[0],a[1],a[2]);
+const days=Math.max(0,Math.round((new Date(2027,0,9)-today)/864e5));
+$("days").textContent=days;$("dayst").textContent=days===1?"Tag bis zum Wiedereinstieg":days===0?"Heute geht es wieder los":"Tage bis zum Wiedereinstieg";
+let cur=WK.findIndex(w=>today<=D(w.e));if(cur<0)cur=3;
+const id=(k,j)=>`c-${p}-${k}-${j}`;
+
+function render(){
+const P=W[p];
+document.querySelectorAll(".pick button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.p===p));
+$("tl").innerHTML=WK.map((w,k)=>`<div class="${k===cur?"now":""}" style="flex:${k===0?4:k===3?5:7}">${w.n}</div>`).join("")+`<div class="go">09.01.</div>`;
+$("wtitle").textContent=P.t;$("wintro").textContent=P.i;
+$("weeks").innerHTML=P.w.map((s,k)=>`<div class="wk${k===cur?" cur":""}"><div><h3>${WK[k].n}</h3><div class="d">${WK[k].d}${WK[k].x?" · "+WK[k].x:""}</div></div><div class="chk">${s.map((x,j)=>`<label for="${id(k,j)}"><input type="checkbox" id="${id(k,j)}" ${st.c[id(k,j)]?"checked":""}><span>${S[x].n}<small>${S[x].t}</small></span></label>`).join("")}</div></div>`).join("");
+const used=[...new Set(P.w.flat())];
+$("sess").innerHTML=used.map(x=>`<details class="sess"><summary>${S[x].n}<span>${S[x].t}</span></summary><div class="in"><ol>${S[x].s.map(l=>`<li>${l}</li>`).join("")}</ol>${S[x].x?`<p class="meta">${S[x].x}</p>`:""}${vl(S[x].v)}</div></details>`).join("");
+$("stufen").hidden=p!=="back";
+$("expl").textContent={basis:"Basis",plus:"Plus",back:"Wiedereinstieg"}[p];
+$("ex").innerHTML=EX.map(e=>`<div class="card">${fig(e)}<h3>${e.n}</h3><div class="dose">${e.d[p]}</div><ol>${e.s.map(l=>`<li>${l}</li>`).join("")}</ol><p class="cue">${e.c}</p>${vl(e.v)}</div>`).join("");
+prog();
+}
+function next(){
+const P=W[p];
+for(let k=cur;k<4;k++)for(let j=0;j<P.w[k].length;j++)if(!st.c[id(k,j)])return[k,j];
+for(let k=0;k<cur;k++)for(let j=0;j<P.w[k].length;j++)if(!st.c[id(k,j)])return[k,j];
+return null;
+}
+function prog(){
+const P=W[p];const all=P.w.flat().length;let n=0,wn=0;
+P.w.forEach((s,k)=>s.forEach((x,j)=>{if(st.c[id(k,j)]){n++;if(k===cur)wn++}}));
+$("prog").style.width=(100*n/all)+"%";
+$("progt").textContent=`${n} von ${all} Einheiten erledigt · diese Woche ${wn} von ${P.w[cur].length}`;
+$("share").href="https://wa.me/?text="+encodeURIComponent(`${WK[cur].n} Winterpause: ${wn} von ${P.w[cur].length} Einheiten erledigt.`);
+const nx=next();
+if(!nx){$("nlab").textContent="Alles erledigt";$("ntitle").textContent="Stark. Bis Samstag, 09.01.";$("nmeta").textContent="";$("nsteps").innerHTML="";$("ndone").hidden=true;return}
+const x=S[P.w[nx[0]][nx[1]]];$("ndone").hidden=false;$("ndone").dataset.k=id(nx[0],nx[1]);
+$("nlab").textContent=nx[0]===cur?"Als Nächstes":"Noch offen aus "+WK[nx[0]].n;
+$("ntitle").textContent=x.n;$("nmeta").textContent=x.t+" · "+WK[nx[0]].n;
+$("nsteps").innerHTML=x.s.map(l=>`<li>${l}</li>`).join("")+(x.v?`<li style="list-style:none;margin-left:-22px">${vl(x.v)}</li>`:"");
+}
+document.querySelector(".pick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;p=b.dataset.p;st.p=p;save();render()});
+$("weeks").addEventListener("change",e=>{if(e.target.type!=="checkbox")return;st.c[e.target.id]=e.target.checked;save();prog()});
+$("ndone").addEventListener("click",()=>{const k=$("ndone").dataset.k;st.c[k]=true;save();const c=$(k);if(c)c.checked=true;prog()});
+document.querySelectorAll(".sug").forEach(g=>g.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const i=$(g.dataset.for);i.value=b.textContent;i.dispatchEvent(new Event("input",{bubbles:true}))}));
+["w1","d1"].forEach(i=>{const el=$(i);try{el.value=localStorage.getItem("wp-"+i)||""}catch(e){}el.addEventListener("input",()=>{try{localStorage.setItem("wp-"+i,el.value)}catch(e){}})});
+
+$("nums").innerHTML=NUMS.map(n=>`<div><b>${n.b}</b><p>${n.t}</p><span class="meta">${n.s}</span></div>`).join("");
+$("src").innerHTML=SRC.map(s=>`<li><b>${esc(s.k)}</b> · ${esc(s.f)} <a href="${esc(s.u)}" target="_blank" rel="noopener">Zur Studie</a><span class="w">${esc(s.w)}</span></li>`).join("");
+
+const V=["plan","uebungen","quellen"];
+function route(){const h=location.hash.slice(1);const v=V.includes(h)?h:"plan";
+V.forEach(x=>$("v-"+x).hidden=x!==v);
+document.querySelectorAll(".tabs a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});}
+addEventListener("hashchange",()=>{route();if(V.includes(location.hash.slice(1)))document.querySelector(".tabs").scrollIntoView()});
+render();route();
+}
+</script>
+<script>
+{
+const inst=document.getElementById("inst"),btn=document.getElementById("instbtn");
+const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+if(!standalone)inst.hidden=false;
+let ev=null;
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();ev=e;btn.hidden=false;document.getElementById("insttxt").textContent="Der Plan läuft auch einfach so im Browser. Als App startet er auch ohne Internet. Nutze danach nur noch die App, weil die Häkchen getrennt gespeichert werden."});
+btn.addEventListener("click",async()=>{if(!ev)return;ev.prompt();await ev.userChoice;ev=null;btn.hidden=true});
+addEventListener("appinstalled",()=>{inst.hidden=true});
+if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+}
+</script>
+</body>
+</html>
