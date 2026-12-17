@@ -306,7 +306,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const S={
 A:{n:"Kraftzirkel",t:"15–20 Min",s:["2 Min warm machen mit Hampelmann und Kniehebelauf am Platz.","Alle 8 Übungen aus dem Reiter Übungen nacheinander in deiner Dosierung.","Zwischen zwei Einheiten mit Nordics liegt mindestens ein Tag."]},
 B:{n:"Laufen mit Tempo",t:"25–30 Min",v:[["Video Steigerungsläufe auf Deutsch","https://www.youtube.com/watch?v=Qrq80TuNoB8"]],s:["8 Min locker einlaufen.","5 Min Bremsen und Landen. Lauf 4 × locker an und stopp in zwei Schritten tief ab. Danach 2 × 5 Sprünge aus dem Stand mit weicher Landung.","2 × 4 Min zügig. Du kannst nur noch kurze Sätze sprechen. Dazwischen 2 Min gehen.","Steigerungsläufe über 60 m. Langsam anlaufen, schneller werden und auslaufen. Das Zieltempo steigt jede Woche (W1 75 %, W2 85 %, W3 90 %)."],x:"70 % fühlt sich flott und locker an. 90 % ist fast voll, aber noch kontrolliert. Lauf nur auf trockenem Boden. Bei Glätte gehen Treppe, Rad oder Crosstrainer mit 2 × 4 Min zügig."},
-"A+":{n:"Kraftzirkel Plus",t:"25–30 Min",v:[["Video bulgarische Kniebeuge","https://www.youtube.com/watch?v=tcEAeBjSkHI"]],s:["Kraftzirkel in der Plus-Dosierung.","Bulgarische Kniebeuge mit dem hinteren Fuß auf dem Sofa, 3 × 8 pro Bein. In 3 Sek langsam absenken.","Liegestütz 3 × 8–12."]},
+"A+":{n:"Kraftzirkel Plus",t:"25–30 Min",s:["Alle 8 Übungen aus dem Kraftzirkel in der Plus-Dosierung.","Danach die bulgarische Kniebeuge, 3 × 8 pro Bein.","Zum Schluss Liegestütz, 3 × 8–12."],x:"Beide Zusatzübungen findest du mit Zeichnung und Video im Reiter Übungen."},
 "B+":{n:"Intervalle",t:"30 Min",s:["10 Min einlaufen.","4 × 4 Min hart. Am Ende kannst du kaum noch sprechen. Dazwischen 3 Min locker traben.","Für Abwechslung gehen auch 2 Blöcke à 8 Min mit 15 Sek schnell und 15 Sek locker."]},
 "C+":{n:"Sprint und Sprung",t:"30 Min",v:[["Video 5-10-5","https://www.youtube.com/watch?v=z-wV9O8y-a0"],["Video Abstoppen FIFA 11+","https://www.youtube.com/watch?v=mFpOPRUohgA"]],s:["10 Min einlaufen und 4 Steigerungsläufe.","6 × 20 m Antritt. Zurück gehst du locker. Woche 1 bis 80 %, Woche 2 bis 90 %, danach bis 95 %.","4 × Richtungswechsel über 5-10-5 m, geplant und kontrolliert.","3 × 5 Strecksprünge und 3 × 6 Seitsprünge pro Seite. Jede Landung 2 Sek halten."]},
 D:{n:"Locker bewegen",t:"30–45 Min",s:["Ruhiger Dauerlauf, Rad oder Schwimmen. Unterhalten muss noch gehen."]},
@@ -345,7 +345,13 @@ f:[{p:'<rect class="pr" x="8" y="-8" width="8" height="100"/><circle class="ar" 
 {p:'<rect class="pr" x="8" y="-8" width="8" height="100"/><circle class="ar" cx="16" cy="46" r="3"/><line class="bd" x1="16" y1="46" x2="118" y2="46"/>',l:[[80,22,80,56],[68,24,92,24],[80,56,74,90],[80,56,86,90],[68,24,66,40,66,56],[92,24,95,44]],h:[[95,44,118,46]],c:[80,11]}]},
 {n:"Seitstütz",v:[["Video auf Deutsch", "https://www.youtube.com/watch?v=ZRYKTCGI7BY"], ["Video FIFA 11+", "https://www.youtube.com/watch?v=U4qn6CHzZ2Q"]],s:["Auf die Seite legen und auf den Unterarm stützen.","Hüfte anheben, bis Kopf, Hüfte und Füße eine Linie bilden.","Halten, dann die Seite wechseln."],c:"Nicht durchhängen. Schwerer wird es mit angehobenem oberem Bein.",d:{basis:"2×30 Sek pro Seite",plus:"2×45 Sek, oberes Bein hoch",back:"2×20 Sek pro Seite"},
 f:[{p:'',l:[[48,90,30,90,33,68],[80,86,140,90]],h:[[33,68,80,86]],c:[24,59]},
-{p:'',l:[[48,90,30,90,33,67],[84,77,140,88]],h:[[33,67,84,77]],c:[24,58]}]}
+{p:'',l:[[48,90,30,90,33,67],[84,77,140,88]],h:[[33,67,84,77]],c:[24,58]}]},
+{n:"Bulgarische Kniebeuge",o:"plus",v:[["Video kurz","https://www.youtube.com/watch?v=tcEAeBjSkHI"],["Ausführlich (englisch)","https://www.youtube.com/watch?v=4bNQITw0VdY"]],s:["Stell dich einen großen Schritt vor das Sofa. Ein Fuß liegt mit dem Spann hinten auf der Sofakante.","In 3 Sek gerade nach unten sinken, bis das hintere Knie fast den Boden berührt.","Über das vordere Bein kräftig hochdrücken."],c:"Das vordere Knie zeigt über die Fußspitze und kippt nicht nach innen. Wackelt es, stütz dich mit einer Hand an der Wand ab.",d:{plus:"Nur im Plus-Plan · 3×8 pro Bein"},
+f:[{p:'<rect class="pr" x="112" y="66" width="40" height="26" rx="4"/>',l:[[58,68,50,90],[70,44,92,58,118,64],[70,44,68,20],[68,22,60,36,62,46]],h:[[70,44,58,68]],c:[67,10]},
+{p:'<rect class="pr" x="112" y="66" width="40" height="26" rx="4"/>',l:[[74,62,96,84,118,64],[46,66,50,90],[74,62,68,38],[68,40,58,52,58,62]],h:[[74,62,46,66]],c:[66,28]}]},
+{n:"Liegestütz",o:"plus",v:[["Video (englisch)","https://www.youtube.com/watch?v=GX87fbBd78A"]],s:["Hände etwas weiter als schulterbreit unter die Schultern. Der Körper ist gerade von Kopf bis Fuß.","Langsam absenken, bis die Brust knapp über dem Boden ist. Die Ellbogen zeigen schräg nach hinten.","Kräftig hochdrücken."],c:"Der Po hängt nicht durch und ragt nicht hoch. Schaffst du keine 8 sauber, stütz die Hände auf das Sofa oder geh auf die Knie.",d:{plus:"Nur im Plus-Plan · 3×8–12"},
+f:[{p:'',l:[[40,62,92,74,140,89]],h:[[40,90,40,62]],c:[31,57]},
+{p:'',l:[[44,80,92,84,140,89]],h:[[48,90,62,74,46,80]],c:[34,76]}]}
 ];
 const vl=v=>v&&v.length?`<div class="row2">${v.map(x=>`<a class="btn sub" href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join("")}</div>`:"";
 const pl=a=>{let s="";for(let i=0;i<a.length;i+=2)s+=a[i]+","+a[i+1]+" ";return s};
@@ -375,7 +381,7 @@ const used=[...new Set(P.w.flat())];
 $("sess").innerHTML=used.map(x=>`<details class="sess"><summary>${S[x].n}<span>${S[x].t}</span></summary><div class="in"><ol>${S[x].s.map(l=>`<li>${l}</li>`).join("")}</ol>${S[x].x?`<p class="meta">${S[x].x}</p>`:""}${vl(S[x].v)}</div></details>`).join("");
 $("stufen").hidden=p!=="back";
 $("expl").textContent={basis:"Basis",plus:"Plus",back:"Wiedereinstieg"}[p];
-$("ex").innerHTML=EX.map(e=>`<div class="card">${fig(e)}<h3>${e.n}</h3><div class="dose">${e.d[p]}</div><ol>${e.s.map(l=>`<li>${l}</li>`).join("")}</ol><p class="cue">${e.c}</p>${vl(e.v)}</div>`).join("");
+$("ex").innerHTML=EX.filter(e=>!e.o||e.o===p).map(e=>`<div class="card">${fig(e)}<h3>${e.n}</h3><div class="dose">${e.d[p]}</div><ol>${e.s.map(l=>`<li>${l}</li>`).join("")}</ol><p class="cue">${e.c}</p>${vl(e.v)}</div>`).join("");
 prog();
 }
 function next(){
