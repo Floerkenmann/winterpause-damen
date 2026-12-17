@@ -152,17 +152,19 @@ footer{color:var(--soft);font-size:14px;padding-block:24px}
 .inst h3{margin-bottom:2px;font-size:21px}
 .chal{border:2px solid var(--blue2)}
 .chal h2{margin-bottom:.3em}
-.lad{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:14px 0 18px}
+.lad{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:14px 0 18px}
 .lad div{background:var(--bg);border-radius:10px;padding:10px 6px;text-align:center;font-size:14px;color:var(--soft)}
 .lad b{display:block;font:800 26px/1 "Barlow Condensed",sans-serif;color:var(--ink)}
 .lad div.max{background:var(--or);color:#160a04}
 .lad div.max b{color:#160a04}
+.lad div.jok{background:var(--surface,#fff);border:2px dashed var(--or);color:var(--or-ink)}
+.lad div.jok b{color:var(--or-ink)}
 .lad div.no b{color:var(--soft)}
 .me{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:end;border-top:1px solid var(--line);padding-top:16px}
 .me .big{font:800 48px/1 "Barlow Condensed",sans-serif;color:var(--or-ink)}
 .me .big span{font:600 17px Barlow,sans-serif;color:var(--soft)}
 .me.ok .big{color:#15803d}
-@media(max-width:600px){.lad{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.lad b{font-size:20px}.lad div{font-size:12px;padding:8px 2px}.me{grid-template-columns:1fr}}
+@media(max-width:600px){.lad{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.lad b{font-size:20px}.lad div{font-size:12px;padding:8px 2px}.me{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -220,6 +222,7 @@ footer{color:var(--soft);font-size:14px;padding-block:24px}
 <h2>Team-Challenge</h2>
 <p>Die Challenge schafft, wer bis Freitag 08.01. mindestens 6 Einheiten erledigt. Das gilt für alle drei Pläne.</p>
 <p>Ab 8 Spielerinnen zahle ich für jede 2 € in die Mannschaftskasse. Schaffen es alle 14, lege ich 2 € drauf und es werden 30 €. Unter 8 Spielerinnen gibt es nichts.</p>
+<p>Joker ist unsere Physio Vivi. Sie macht auch mit. Schaffen es alle 14 und Vivi, lege ich noch 5 € drauf. Dann sind es 35 €.</p>
 <p>Die Häkchen zählen pro Plan. Bleib deshalb bei einem Plan.</p>
 <div class="lad" aria-label="Staffel der Team-Challenge">
 <div class="no"><b>0 €</b>unter 8</div>
@@ -227,6 +230,7 @@ footer{color:var(--soft);font-size:14px;padding-block:24px}
 <div><b>20 €</b>10</div>
 <div><b>24 €</b>12</div>
 <div class="max"><b>30 €</b>alle 14</div>
+<div class="jok"><b>35 €</b>+ Vivi</div>
 </div>
 <div class="me" id="me">
 <div><div class="big" id="chn">0<span> von 6 Einheiten</span></div><div class="bar"><div id="chb"></div></div><p class="meta" id="cht" style="margin:0"></p></div>
