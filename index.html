@@ -59,7 +59,7 @@ button,.btn{font:inherit}
 .tl div.go{background:var(--or);color:#160a04;font-weight:700;flex:0 0 auto}
 .tabs{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
 .tabs .wrap{display:flex;gap:4px}
-.tabs a{flex:1;text-align:center;padding:13px 6px;text-decoration:none;color:var(--soft);font-weight:700;border-bottom:3px solid transparent;min-height:44px}
+.tabs a{flex:1;text-align:center;padding:13px 4px;white-space:nowrap;text-decoration:none;color:var(--soft);font-weight:700;border-bottom:3px solid transparent;min-height:44px}
 .tabs a[aria-current=page]{color:var(--ink);border-color:var(--or)}
 .tabs a:focus-visible{outline:3px solid var(--or);outline-offset:-3px}
 .view[hidden],section[hidden]{display:none}
@@ -166,7 +166,7 @@ footer{color:var(--soft);font-size:14px;padding-block:24px}
 </div>
 </header>
 
-<nav class="tabs" aria-label="Bereiche"><div class="wrap"><a href="#plan" data-v="plan">Mein Plan</a><a href="#uebungen" data-v="uebungen">Übungen</a><a href="#quellen" data-v="quellen">Quellen</a></div></nav>
+<nav class="tabs" aria-label="Bereiche"><div class="wrap"><a href="#plan" data-v="plan">Mein Plan</a><a href="#uebungen" data-v="uebungen">Übungen</a><a href="#warum" data-v="warum">Warum</a><a href="#quellen" data-v="quellen">Quellen</a></div></nav>
 
 <main>
 <div class="view" id="v-plan">
@@ -246,11 +246,18 @@ footer{color:var(--soft);font-size:14px;padding-block:24px}
 </div></section>
 </div>
 
-<div class="view" id="v-quellen" hidden>
+<div class="view" id="v-warum" hidden>
 <section class="sec"><div class="wrap">
 <h2>Warum das wirkt</h2>
+<p>Diese Zahlen stecken hinter dem Plan. Jede Studie findest du im Reiter Quellen.</p>
 <div class="nums" id="nums"></div>
-<h2 style="margin-top:12px">Alle Quellen</h2>
+<a class="btn sub" href="#quellen">Zu den Quellen</a>
+</div></section>
+</div>
+
+<div class="view" id="v-quellen" hidden>
+<section class="sec"><div class="wrap">
+<h2>Alle Quellen</h2>
 <p>Alle Studien sind veröffentlicht und über den Link nachlesbar. Die Zahlen stammen aus Studien mit Frauen und Männern aus Handball, Fußball, Basketball und Volleyball. Die Dosierungen für zu Hause sind daraus abgeleitet und als Gesamtpaket nicht getestet.</p>
 <ul class="src" id="src"></ul>
 </div></section>
@@ -367,7 +374,7 @@ document.querySelectorAll(".sug").forEach(g=>g.addEventListener("click",e=>{cons
 $("nums").innerHTML=NUMS.map(n=>`<div><b>${n.b}</b><p>${n.t}</p><span class="meta">${n.s}</span></div>`).join("");
 $("src").innerHTML=SRC.map(s=>`<li><b>${esc(s.k)}</b> · ${esc(s.f)} <a href="${esc(s.u)}" target="_blank" rel="noopener">Zur Studie</a><span class="w">${esc(s.w)}</span></li>`).join("");
 
-const V=["plan","uebungen","quellen"];
+const V=["plan","uebungen","warum","quellen"];
 function route(){const h=location.hash.slice(1);const v=V.includes(h)?h:"plan";
 V.forEach(x=>$("v-"+x).hidden=x!==v);
 document.querySelectorAll(".tabs a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});}
